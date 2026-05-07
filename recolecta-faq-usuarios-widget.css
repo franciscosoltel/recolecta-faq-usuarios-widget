@@ -1,0 +1,305 @@
+[data-recolecta-faq-usuarios-widget] {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1b2430;
+      --muted: #5f6b7a;
+      --brand: #005ea8;
+      --brand-dark: #003f73;
+      --line: #d9e2ec;
+      --soft: #eef5fb;
+      --ok: #0b7a53;
+      --warn: #9a5b00;
+      --danger: #a33a3a;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(20, 40, 70, .08);
+    }
+
+    [data-recolecta-faq-usuarios-widget] * { box-sizing: border-box; }
+
+    
+
+    [data-recolecta-faq-usuarios-widget] {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+    [data-recolecta-faq-usuarios-widget] a { color: var(--brand); }
+
+    [data-recolecta-faq-usuarios-widget] .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: #fff;
+      color: var(--brand-dark);
+      padding: 10px 14px;
+      border-radius: 8px;
+      z-index: 999;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .skip-link:focus { left: 8px; }
+
+    [data-recolecta-faq-usuarios-widget] header.hero {
+      background: linear-gradient(135deg, #003f73 0%, #005ea8 58%, #2f8ed8 100%);
+      color: #fff;
+      padding: 54px 22px 44px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .wrap {
+      width: min(1180px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 999px;
+      font-size: .88rem;
+      background: rgba(255,255,255,.12);
+    }
+
+    [data-recolecta-faq-usuarios-widget] h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.05;
+      letter-spacing: -.03em;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .hero p {
+      margin: 0;
+      font-size: 1.08rem;
+      max-width: 760px;
+      color: rgba(255,255,255,.9);
+    }
+
+    [data-recolecta-faq-usuarios-widget] .hero-card {
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.25);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .hero-card strong { display: block; font-size: 1.05rem; margin-bottom: 10px; }
+    [data-recolecta-faq-usuarios-widget] .hero-card ul { margin: 0; padding-left: 20px; color: rgba(255,255,255,.92); }
+
+    [data-recolecta-faq-usuarios-widget] nav.category-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246,248,251,.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    [data-recolecta-faq-usuarios-widget] .nav-inner {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 12px 0;
+    }
+
+    .nav-inner a,
+    [data-recolecta-faq-usuarios-widget] .chip {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      text-decoration: none;
+      color: var(--brand-dark);
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: .94rem;
+    }
+
+    [data-recolecta-faq-usuarios-widget] main { padding: 32px 0 56px; }
+
+    [data-recolecta-faq-usuarios-widget] .tools {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 26px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .searchbox {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 10px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    [data-recolecta-faq-usuarios-widget] .searchbox input {
+      width: 100%;
+      border: 0;
+      outline: 0;
+      font: inherit;
+      background: transparent;
+      color: var(--text);
+    }
+
+    [data-recolecta-faq-usuarios-widget] .btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font: inherit;
+      cursor: pointer;
+      background: var(--brand);
+      color: #fff;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .btn.secondary {
+      color: var(--brand-dark);
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+
+    [data-recolecta-faq-usuarios-widget] section.faq-section {
+      margin: 0 0 34px;
+      scroll-margin-top: 90px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .section-head {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .section-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--soft);
+      color: var(--brand-dark);
+      flex: 0 0 auto;
+      font-size: 1.25rem;
+    }
+
+    [data-recolecta-faq-usuarios-widget] h2 {
+      margin: 0 0 4px;
+      font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+      letter-spacing: -.02em;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .section-head p { margin: 0; color: var(--muted); }
+
+    [data-recolecta-faq-usuarios-widget] .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] details.faq-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(20, 40, 70, .04);
+      overflow: hidden;
+    }
+
+    [data-recolecta-faq-usuarios-widget] details[open] { border-color: #b9d7ef; }
+
+    [data-recolecta-faq-usuarios-widget] summary {
+      cursor: pointer;
+      padding: 16px 18px;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+      font-weight: 700;
+    }
+
+    [data-recolecta-faq-usuarios-widget] summary::-webkit-details-marker { display: none; }
+
+    [data-recolecta-faq-usuarios-widget] summary::after {
+      content: "+";
+      color: var(--brand);
+      font-size: 1.35rem;
+      line-height: 1;
+      flex: 0 0 auto;
+    }
+
+    [data-recolecta-faq-usuarios-widget] details[open] summary::after { content: "−"; }
+
+    [data-recolecta-faq-usuarios-widget] .answer {
+      padding: 0 18px 18px;
+      color: var(--muted);
+    }
+
+    [data-recolecta-faq-usuarios-widget] .answer p { margin: 0 0 10px; }
+    [data-recolecta-faq-usuarios-widget] .answer p:last-child { margin-bottom: 0; }
+    [data-recolecta-faq-usuarios-widget] .answer ul, .answer ol { margin: 8px 0 0 20px; padding: 0; }
+    [data-recolecta-faq-usuarios-widget] .answer li + li { margin-top: 4px; }
+
+    [data-recolecta-faq-usuarios-widget] .note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: var(--soft);
+      border-left: 4px solid var(--brand);
+      border-radius: 10px;
+      color: var(--text);
+    }
+
+    [data-recolecta-faq-usuarios-widget] .tag {
+      display: inline-flex;
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--brand-dark);
+      background: var(--soft);
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-left: 8px;
+    }
+
+    [data-recolecta-faq-usuarios-widget] .empty {
+      display: none;
+      margin: 18px 0 30px;
+      background: #fff;
+      border: 1px dashed var(--line);
+      padding: 20px;
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    [data-recolecta-faq-usuarios-widget] footer {
+      background: #fff;
+      border-top: 1px solid var(--line);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    [data-recolecta-faq-usuarios-widget] code {
+      background: #eef2f7;
+      border: 1px solid #dbe3ec;
+      padding: 1px 5px;
+      border-radius: 6px;
+      color: #233142;
+    }
+
+    @media (max-width: 760px) {
+      .hero-grid, .tools { grid-template-columns: 1fr; }
+      .tools .btn { width: 100%; }
+      [data-recolecta-faq-usuarios-widget] header.hero { padding-top: 38px; }
+    }

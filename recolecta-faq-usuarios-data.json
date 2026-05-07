@@ -1,0 +1,692 @@
+{
+  "meta": {
+    "title": "Preguntas frecuentes para usuarios",
+    "eyebrow": "FAQ · RECOLECTA",
+    "intro": "Guía web para resolver dudas sobre búsqueda de publicaciones, proyectos, datos de investigación, repositorios, validación, evaluación, APIs, widgets e incidencias habituales.",
+    "checklistTitle": "Antes de contactar con soporte",
+    "checklistItems": [
+      "Prueba una búsqueda más amplia.",
+      "Comprueba el repositorio de origen.",
+      "Anota fecha, hora, URL y mensaje de error."
+    ],
+    "searchPlaceholder": "Buscar en las preguntas frecuentes: DOI, filtros, ORCID, OAI-PMH, proyecto...",
+    "openText": "Abrir todo",
+    "closeText": "Cerrar todo",
+    "emptyText": "No se han encontrado preguntas con ese texto. Prueba con un término más general, por ejemplo “autor”, “proyecto”, “metadatos”, “repositorio” o “error”.",
+    "footerNote": "Este FAQ está pensado como ayuda funcional para usuarios. Para incidencias técnicas, adjunta evidencias mínimas y evita compartir información sensible."
+  },
+  "sections": [
+    {
+      "id": "general",
+      "icon": "📌",
+      "title": "1. General",
+      "description": "Conceptos básicos sobre RECOLECTA y sus servicios.",
+      "items": [
+        {
+          "question": "¿Qué es RECOLECTA?",
+          "answerHtml": "<p>RECOLECTA, Recolector de Ciencia Abierta, es la plataforma nacional que agrega contenidos científicos depositados en repositorios españoles de acceso abierto y ofrece servicios relacionados con búsqueda, validación, recolección, estadísticas y evaluación de repositorios.</p>"
+        },
+        {
+          "question": "¿Quién gestiona RECOLECTA?",
+          "answerHtml": "<p>RECOLECTA es gestionada por la Fundación Española para la Ciencia y la Tecnología, FECYT.</p>"
+        },
+        {
+          "question": "¿Qué puedo hacer en RECOLECTA?",
+          "answerHtml": "<p>Buscar publicaciones, datos de investigación y proyectos, consultar registros agregados desde repositorios, localizar el repositorio de origen, validar metadatos y acceder a información sobre la calidad de repositorios.</p>"
+        },
+        {
+          "question": "¿RECOLECTA aloja los documentos?",
+          "answerHtml": "<p>No. RECOLECTA agrega metadatos y ofrece enlaces hacia el repositorio de origen, donde se aloja el documento o el fichero.</p>"
+        },
+        {
+          "question": "¿RECOLECTA es un repositorio?",
+          "answerHtml": "<p>No exactamente. RECOLECTA es un agregador nacional: recopila y normaliza información procedente de repositorios, pero no sustituye al repositorio institucional o temático que conserva el contenido.</p>"
+        },
+        {
+          "question": "¿Qué tipo de usuarios pueden utilizar RECOLECTA?",
+          "answerHtml": "<p>Investigadores, estudiantes, bibliotecarios, gestores de repositorios, responsables institucionales, personal técnico, evaluadores y cualquier persona interesada en consultar resultados científicos en acceso abierto.</p>"
+        },
+        {
+          "question": "¿Hay que registrarse para buscar?",
+          "answerHtml": "<p>No. La búsqueda de publicaciones, datos y proyectos es pública. El acceso con usuario puede ser necesario para funciones específicas de gestión, validación o evaluación de repositorios.</p>"
+        },
+        {
+          "question": "¿El uso de RECOLECTA es gratuito?",
+          "answerHtml": "<p>Sí. Los servicios públicos de búsqueda y consulta están orientados al acceso abierto y se ofrecen sin coste para el usuario final.</p>"
+        },
+        {
+          "question": "¿Qué diferencia hay entre resultados de investigación y proyectos?",
+          "answerHtml": "<p>Los resultados de investigación son publicaciones, datasets u otros documentos. Los proyectos son ayudas o actuaciones de financiación que pueden estar relacionadas con esos resultados mediante metadatos de financiación.</p>"
+        },
+        {
+          "question": "¿Qué diferencia hay entre publicación y dato de investigación?",
+          "answerHtml": "<p>Una publicación suele ser un artículo, tesis, capítulo, libro u otro documento académico. Un dato de investigación es un conjunto de datos, imagen, sonido u otro recurso generado o usado durante una investigación.</p>"
+        },
+        {
+          "question": "¿Qué significa acceso abierto?",
+          "answerHtml": "<p>Significa que el contenido puede consultarse en línea de forma libre, sin barreras económicas para el lector, según las condiciones de acceso y licencia indicadas por el repositorio o la publicación.</p>"
+        },
+        {
+          "question": "¿RECOLECTA modifica los contenidos de los repositorios?",
+          "answerHtml": "<p>No. RECOLECTA recolecta y muestra metadatos. Si un título, autor, fecha, enlace o licencia es incorrecto, normalmente debe corregirse en el repositorio de origen y esperar a una nueva recolección o indexación.</p>"
+        }
+      ]
+    },
+    {
+      "id": "buscador",
+      "icon": "🔍",
+      "title": "2. Búsqueda en RECOLECTA",
+      "description": "Dudas sobre búsqueda simple, avanzada, filtros y ordenación.",
+      "items": [
+        {
+          "question": "¿Cómo hago una búsqueda simple?",
+          "answerHtml": "<p>Introduce una palabra o frase en la caja de búsqueda y selecciona si quieres buscar en resultados de investigación o en proyectos.</p>"
+        },
+        {
+          "question": "¿En qué campos busca el buscador de publicaciones?",
+          "answerHtml": "<p>La búsqueda de publicaciones se apoya principalmente en título, autor o autores y año de publicación. En búsqueda avanzada también se pueden usar otros campos como ORCID, repositorio o identificadores.</p>"
+        },
+        {
+          "question": "¿Qué es la búsqueda avanzada?",
+          "answerHtml": "<p>Es una búsqueda con campos específicos que permite acotar mejor la consulta, por ejemplo por autor, ORCID, repositorio, DOI, Handle, tipo de contenido o proyectos.</p>"
+        },
+        {
+          "question": "¿Puedo buscar por autor?",
+          "answerHtml": "<p>Sí. Puedes introducir el nombre del autor en el buscador avanzado o usarlo como parte de una búsqueda libre.</p>"
+        },
+        {
+          "question": "¿Puedo buscar por ORCID?",
+          "answerHtml": "<p>Sí. Si el registro incluye ORCID y ha sido recolectado correctamente, puedes usarlo para localizar publicaciones asociadas a un autor.</p>"
+        },
+        {
+          "question": "¿Puedo buscar por DOI?",
+          "answerHtml": "<p>Sí. Utiliza el identificador DOI en la búsqueda avanzada o en el campo correspondiente si está disponible.</p>"
+        },
+        {
+          "question": "¿Puedo buscar por Handle?",
+          "answerHtml": "<p>Sí. Puedes buscar por Handle cuando el registro lo expone como identificador.</p>"
+        },
+        {
+          "question": "¿Puedo buscar por repositorio?",
+          "answerHtml": "<p>Sí. En la búsqueda avanzada o en los filtros laterales puedes acotar por repositorio, si el campo está disponible para la consulta realizada.</p>"
+        },
+        {
+          "question": "¿Qué son los filtros laterales?",
+          "answerHtml": "<p>Son facetas que permiten acotar los resultados por criterios como idioma, repositorio, tipo de documento, año u otros campos disponibles.</p>"
+        },
+        {
+          "question": "¿Cómo quito un filtro?",
+          "answerHtml": "<p>Usa “Limpiar filtros” para retirarlos todos o elimina uno concreto desde la X junto al filtro seleccionado.</p>"
+        },
+        {
+          "question": "¿Por qué cambia el número de resultados al aplicar filtros?",
+          "answerHtml": "<p>Porque cada filtro reduce el conjunto de registros que cumplen la búsqueda. Los contadores de las facetas indican cuántos registros coinciden con los términos y filtros aplicados.</p>"
+        },
+        {
+          "question": "¿Qué es buscar información truncada?",
+          "answerHtml": "<p>Es buscar palabras sueltas que no tienen por qué aparecer juntas. Por ejemplo, “guía repositorios” puede recuperar resultados donde aparezcan ambas palabras o coincidencias parciales relacionadas.</p>"
+        },
+        {
+          "question": "¿Cómo busco una frase exacta?",
+          "answerHtml": "<p>Utiliza comillas alrededor de la frase. Aun así, revisa los resultados porque algunos motores también pueden devolver coincidencias parciales si las consideran relevantes.</p>"
+        },
+        {
+          "question": "¿Por qué al buscar una frase aparecen resultados con palabras separadas?",
+          "answerHtml": "<p>El buscador puede ampliar la recuperación para no ocultar resultados relacionados. Si necesitas precisión, usa comillas y combina la frase con filtros como autor, año o repositorio.</p>"
+        },
+        {
+          "question": "¿Qué hago si no aparece ningún resultado?",
+          "answerHtml": "<p>Prueba con menos palabras, elimina filtros, revisa tildes y variantes del nombre, busca por identificador o consulta directamente el repositorio de origen.</p>"
+        },
+        {
+          "question": "¿Por qué no encuentro una publicación reciente?",
+          "answerHtml": "<p>Puede que todavía no haya sido recolectada, que el repositorio no la exponga por OAI-PMH, que tenga errores de metadatos o que esté pendiente de indexación.</p>"
+        },
+        {
+          "question": "¿Puedo buscar solo datos de investigación?",
+          "answerHtml": "<p>Sí. En el entorno de búsqueda o en los filtros puedes seleccionar datos de investigación si esa opción está disponible.</p>"
+        },
+        {
+          "question": "¿Puedo buscar solo proyectos?",
+          "answerHtml": "<p>Sí. Cambia el entorno de búsqueda a “proyectos” y usa términos como código, título, agencia, programa o centro beneficiario.</p>"
+        },
+        {
+          "question": "¿Puedo exportar resultados?",
+          "answerHtml": "<p>Algunas vistas o listados permiten exportación. Si no aparece la opción, la exportación puede no estar disponible para esa búsqueda o perfil de usuario.</p>"
+        },
+        {
+          "question": "¿Por qué el orden de resultados no coincide con lo que esperaba?",
+          "answerHtml": "<p>El orden puede depender de relevancia, fecha, coincidencia de términos, filtros aplicados o configuración del índice. Para localizar algo concreto, usa identificadores o filtros específicos.</p>"
+        }
+      ]
+    },
+    {
+      "id": "resultados",
+      "icon": "📄",
+      "title": "3. Resultados y acceso a documentos",
+      "description": "Interpretación de registros, enlaces, versiones y duplicados.",
+      "items": [
+        {
+          "question": "¿Qué información muestra un resultado?",
+          "answerHtml": "<p>Puede mostrar título, autoría, año, repositorio, tipo de documento, identificadores, enlace al recurso, derechos de acceso y otros metadatos disponibles.</p>"
+        },
+        {
+          "question": "¿Dónde está el texto completo?",
+          "answerHtml": "<p>El texto completo se consulta en el repositorio de origen, a través del enlace mostrado en el registro.</p>"
+        },
+        {
+          "question": "¿Por qué un enlace no abre el documento?",
+          "answerHtml": "<p>Puede estar roto en el repositorio de origen, haber cambiado la URL, existir una restricción temporal o haber un problema técnico. Comprueba el registro en el repositorio y, si persiste, informa con la URL y fecha de consulta.</p>"
+        },
+        {
+          "question": "¿Qué significa “acceso abierto” en un resultado?",
+          "answerHtml": "<p>Indica que el registro declara disponibilidad en abierto. La descarga final depende del repositorio de origen y de cómo exponga el fichero o la página del recurso.</p>"
+        },
+        {
+          "question": "¿Por qué veo el mismo documento varias veces?",
+          "answerHtml": "<p>Puede haber versiones en distintos repositorios, registros duplicados, preprint y versión publicada, o variantes con identificadores diferentes.</p>"
+        },
+        {
+          "question": "¿Qué diferencia hay entre documentos relacionados y versiones?",
+          "answerHtml": "<p>Una versión suele ser otra instancia o actualización del mismo documento. Un documento relacionado puede compartir título, autoría, proyecto, tema u otra relación bibliográfica.</p>"
+        },
+        {
+          "question": "¿Qué hago si un título está mal escrito?",
+          "answerHtml": "<p>Debe corregirse en el repositorio de origen. Después, RECOLECTA lo reflejará tras la recolección e indexación correspondientes.</p>"
+        },
+        {
+          "question": "¿Qué hago si falta un autor?",
+          "answerHtml": "<p>Contacta con el repositorio de origen para corregir el metadato. RECOLECTA mostrará lo que el repositorio exponga en sus metadatos.</p>"
+        },
+        {
+          "question": "¿Qué hago si el año es incorrecto?",
+          "answerHtml": "<p>Comprueba si el registro original distingue fecha de publicación, fecha de depósito, fecha de aceptación o embargo. Si hay error, debe corregirse en el repositorio.</p>"
+        },
+        {
+          "question": "¿Por qué falta el resumen?",
+          "answerHtml": "<p>Porque el repositorio puede no exponer descripción o resumen en los metadatos recolectados, o porque el campo no cumple el formato esperado.</p>"
+        },
+        {
+          "question": "¿Por qué no aparece el DOI aunque el documento lo tiene?",
+          "answerHtml": "<p>Puede que el DOI no esté incluido en el campo de identificador expuesto por el repositorio o que se haya introducido con un formato no reconocido.</p>"
+        },
+        {
+          "question": "¿Por qué el idioma aparece mal?",
+          "answerHtml": "<p>Normalmente se debe a un valor incorrecto o no normalizado en el repositorio de origen. Conviene revisar el metadato de idioma y usar códigos normalizados.</p>"
+        },
+        {
+          "question": "¿Por qué el tipo documental no coincide?",
+          "answerHtml": "<p>El tipo depende del vocabulario usado por el repositorio y de la normalización posterior. Si el valor es ambiguo o no controlado, puede clasificarse de forma inesperada.</p>"
+        },
+        {
+          "question": "¿RECOLECTA puede retirar un registro?",
+          "answerHtml": "<p>RECOLECTA refleja lo que los repositorios exponen. Si un registro debe retirarse, normalmente debe marcarse como eliminado o dejar de exponerse desde el repositorio de origen.</p>"
+        }
+      ]
+    },
+    {
+      "id": "proyectos",
+      "icon": "🧪",
+      "title": "4. Proyectos y financiación",
+      "description": "Búsqueda de proyectos, códigos, agencias y relación con publicaciones.",
+      "items": [
+        {
+          "question": "¿Qué es el buscador de proyectos?",
+          "answerHtml": "<p>Es el servicio que permite consultar ayudas públicas para proyectos de I+D y relacionarlas con publicaciones y otros resultados de investigación.</p>"
+        },
+        {
+          "question": "¿Cómo busco un proyecto concreto?",
+          "answerHtml": "<p>Usa el código del proyecto si lo conoces. También puedes buscar por título, agencia financiadora, programa, convocatoria o centro beneficiario.</p>"
+        },
+        {
+          "question": "¿Qué campos puede tener un proyecto?",
+          "answerHtml": "<p>Puede incluir código, título, año de convocatoria, programa, subprograma, agencia, código de agencia, centro beneficiario, centro de ejecución, duración, actuación, unidad de gestión y entidad convocante.</p>"
+        },
+        {
+          "question": "¿Qué hago si no encuentro un proyecto?",
+          "answerHtml": "<p>Prueba con el código sin espacios, con una parte del título, con la agencia o con el centro beneficiario. Si sigue sin aparecer, puede no estar incluido en la cobertura actual o estar indexado con una variante de denominación.</p>"
+        },
+        {
+          "question": "¿Por qué el proyecto aparece con una denominación distinta?",
+          "answerHtml": "<p>La denominación puede proceder de la fuente original de financiación o de la normalización aplicada durante la importación. Usa el código del proyecto para confirmar que se trata del mismo.</p>"
+        },
+        {
+          "question": "¿Qué es el metadato de fuente de financiación?",
+          "answerHtml": "<p>Es el metadato que permite indicar qué proyecto o entidad financió un resultado de investigación. En oai_dc suele exponerse en <code>dc:relation</code>; en oai_oaire, en <code>oaire:fundingReference</code>.</p>"
+        },
+        {
+          "question": "¿Cómo se vinculan publicaciones y proyectos?",
+          "answerHtml": "<p>La vinculación se realiza cuando los registros incluyen información de financiación normalizada, especialmente código de proyecto, agencia o referencia de financiación.</p>"
+        },
+        {
+          "question": "¿Por qué una publicación no aparece asociada a su proyecto?",
+          "answerHtml": "<p>Puede faltar el metadato de financiación, estar en un formato no esperado, tener un código incorrecto o no haber sido recolectada/indexada tras la corrección.</p>"
+        },
+        {
+          "question": "¿Puedo enriquecer manualmente un registro con financiación?",
+          "answerHtml": "<p>El enriquecimiento debe realizarse en el repositorio o sistema de origen. RECOLECTA ofrece información y servicios para ayudar a localizar proyectos y normalizar la referencia.</p>"
+        },
+        {
+          "question": "¿Qué diferencia hay entre agencia y código de agencia?",
+          "answerHtml": "<p>La agencia es la entidad financiadora o su acrónimo; el código de agencia suele ser un identificador persistente o referencia normalizada de esa entidad.</p>"
+        },
+        {
+          "question": "¿Qué hago si un proyecto tiene datos erróneos?",
+          "answerHtml": "<p>Recopila el código del proyecto, dato incorrecto, fuente correcta y captura o URL. Si eres gestor, comunícalo al canal de soporte correspondiente para revisión.</p>"
+        }
+      ]
+    },
+    {
+      "id": "repositorios",
+      "icon": "🏛️",
+      "title": "5. Repositorios y recolección",
+      "description": "Preguntas habituales para gestores de repositorios.",
+      "items": [
+        {
+          "question": "¿Cómo llegan mis registros a RECOLECTA?",
+          "answerHtml": "<p>A través de recolección mediante OAI-PMH. El repositorio expone metadatos y RECOLECTA los recolecta, procesa e indexa.</p>"
+        },
+        {
+          "question": "¿Qué es OAI-PMH?",
+          "answerHtml": "<p>Es el protocolo usado para intercambiar metadatos entre repositorios y recolectores. Permite operaciones como identificar el repositorio, listar formatos, listar registros y obtener registros concretos.</p>"
+        },
+        {
+          "question": "¿Qué es una baseURL OAI-PMH?",
+          "answerHtml": "<p>Es la URL base del endpoint OAI-PMH del repositorio. Es imprescindible para validar y recolectar metadatos.</p>"
+        },
+        {
+          "question": "¿Qué formatos de metadatos deben exponerse?",
+          "answerHtml": "<p>Como mínimo debe estar disponible un formato compatible como <code>oai_dc</code>. Para mayor calidad e interoperabilidad, se recomienda exponer también formatos alineados con OpenAIRE, como <code>oai_oaire</code>.</p>"
+        },
+        {
+          "question": "¿Cada cuánto se recolectan los repositorios?",
+          "answerHtml": "<p>La recolección se realiza de forma periódica. En la documentación de RECOLECTA se describe una periodicidad semanal para los repositorios agregados.</p>"
+        },
+        {
+          "question": "¿Por qué un cambio en mi repositorio no se ve inmediatamente?",
+          "answerHtml": "<p>Puede estar pendiente de nueva recolección, transformación, normalización, reindexación o limpieza de caché.</p>"
+        },
+        {
+          "question": "¿Qué son los sets OAI-PMH?",
+          "answerHtml": "<p>Son conjuntos que permiten agrupar registros dentro de un repositorio. Pueden usarse para exponer solo la colección de investigación u otros subconjuntos relevantes.</p>"
+        },
+        {
+          "question": "¿Conviene separar colección científica, docente e institucional?",
+          "answerHtml": "<p>Sí. Para una recolección de calidad, las colecciones deben estar claramente diferenciadas y los metadatos deben permitir identificar la producción científica.</p>"
+        },
+        {
+          "question": "¿Qué es un resumptionToken?",
+          "answerHtml": "<p>Es un token que permite continuar una respuesta OAI-PMH paginada cuando hay muchos registros. Debe mantenerse válido el tiempo suficiente para completar la recolección.</p>"
+        },
+        {
+          "question": "¿Qué tamaño de lote OAI-PMH es recomendable?",
+          "answerHtml": "<p>La guía de evaluación recoge como criterio obligatorio que el tamaño del lote esté dentro del rango de 100 a 500 registros.</p>"
+        },
+        {
+          "question": "¿Qué estrategia de registros eliminados debe usarse?",
+          "answerHtml": "<p>El repositorio debe implementar una estrategia de eliminación transitoria o persistente para que el recolector pueda detectar registros retirados.</p>"
+        },
+        {
+          "question": "¿Por qué fallan las recolecciones incrementales?",
+          "answerHtml": "<p>Las causas habituales son datestamps incoherentes, cambios no reflejados en OAI-PMH, resumptionToken caducado, errores XML, timeouts o formatos de fecha inconsistentes.</p>"
+        },
+        {
+          "question": "¿Qué es el datestamp?",
+          "answerHtml": "<p>Es la fecha OAI-PMH que indica cuándo un registro fue creado, actualizado o eliminado. Es clave para la recolección incremental.</p>"
+        },
+        {
+          "question": "¿Qué datos mínimos debo enviar para una incidencia de recolección?",
+          "answerHtml": "<p>Herramienta afectada, baseURL OAI-PMH y mensaje exacto o captura con fecha y hora. No incluyas contraseñas, tokens ni datos sensibles.</p>"
+        }
+      ]
+    },
+    {
+      "id": "validador",
+      "icon": "✅",
+      "title": "6. Validador RECOLECTA",
+      "description": "Validación de repositorios, metadatos y OAI-PMH.",
+      "items": [
+        {
+          "question": "¿Para qué sirve el Validador RECOLECTA?",
+          "answerHtml": "<p>Permite autoevaluar el grado de cumplimiento de un repositorio con directrices nacionales y europeas de interoperabilidad e identificar registros con errores.</p>"
+        },
+        {
+          "question": "¿Puedo validar varias veces?",
+          "answerHtml": "<p>Sí. El validador está pensado para que los repositorios puedan autoevaluarse tantas veces como sea necesario durante la mejora de sus metadatos.</p>"
+        },
+        {
+          "question": "¿Qué perfiles puede validar?",
+          "answerHtml": "<p>Puede validar perfiles basados en <code>oai_dc</code> y perfiles alineados con OpenAIRE, como <code>oai_oaire</code>, según la configuración y disponibilidad del repositorio.</p>"
+        },
+        {
+          "question": "¿Qué significa un error obligatorio?",
+          "answerHtml": "<p>Significa que el registro o el repositorio incumple una regla necesaria para la recolección o evaluación. Debe corregirse antes de considerar el cumplimiento adecuado.</p>"
+        },
+        {
+          "question": "¿Qué significa una recomendación?",
+          "answerHtml": "<p>Es una mejora aconsejable para aumentar calidad, interoperabilidad y visibilidad, aunque puede no bloquear la recolección.</p>"
+        },
+        {
+          "question": "¿Por qué el validador dice que falta un campo si el dato aparece en la web del repositorio?",
+          "answerHtml": "<p>La web del repositorio y la salida OAI-PMH no siempre muestran lo mismo. El validador analiza los metadatos expuestos por OAI-PMH, no necesariamente la página HTML pública.</p>"
+        },
+        {
+          "question": "¿Por qué falla Identify?",
+          "answerHtml": "<p>Puede deberse a endpoint incorrecto, XML inválido, falta de datos obligatorios, correo no válido, respuesta no OAI-PMH o problemas de disponibilidad.</p>"
+        },
+        {
+          "question": "¿Por qué falla ListRecords?",
+          "answerHtml": "<p>Las causas habituales son errores XML, registros no válidos, resumptionToken caducado, timeout, formato no soportado o errores al paginar grandes volúmenes.</p>"
+        },
+        {
+          "question": "¿Por qué falla ListMetadataFormats?",
+          "answerHtml": "<p>Puede que el repositorio no exponga el formato solicitado, que el prefijo no coincida o que la respuesta OAI-PMH esté mal formada.</p>"
+        },
+        {
+          "question": "¿Qué hago si el validador muestra errores de encoding?",
+          "answerHtml": "<p>Revisa que la salida XML esté en UTF-8 válido, sin caracteres de control, entidades mal escapadas o contenido copiado desde fuentes con codificación incompatible.</p>"
+        },
+        {
+          "question": "¿Qué hago si un registro concreto falla?",
+          "answerHtml": "<p>Obtén el registro por identificador OAI-PMH, valida el XML, revisa campos obligatorios y corrige el metadato en el repositorio de origen.</p>"
+        },
+        {
+          "question": "¿Un repositorio puede ser recolectado si tiene algunos registros con errores?",
+          "answerHtml": "<p>Depende del tipo y volumen de errores. Los errores obligatorios recurrentes pueden impedir o degradar la recolección y afectar a la visibilidad.</p>"
+        }
+      ]
+    },
+    {
+      "id": "evaluador",
+      "icon": "🏅",
+      "title": "7. Evaluador y calidad de repositorios",
+      "description": "Proceso de evaluación, distintivo y evidencias.",
+      "items": [
+        {
+          "question": "¿Qué es el Evaluador RECOLECTA?",
+          "answerHtml": "<p>Es el sistema usado para evaluar la calidad de repositorios de acceso abierto según criterios de políticas, metadatos, interoperabilidad, logs/estadísticas, visibilidad y gestión de datos de investigación.</p>"
+        },
+        {
+          "question": "¿Quién puede participar en la evaluación?",
+          "answerHtml": "<p>Los repositorios españoles de acceso abierto que estén agregados en RECOLECTA en el momento de la inscripción.</p>"
+        },
+        {
+          "question": "¿Quién debe presentar la solicitud?",
+          "answerHtml": "<p>La persona gestora del repositorio, usando la dirección de correo electrónico del proveedor de datos que figura en RECOLECTA.</p>"
+        },
+        {
+          "question": "¿Qué fases tiene la evaluación?",
+          "answerHtml": "<p>Acceso, cuestionario de evaluación, documentación, evaluación, resolución provisional, periodo de alegaciones y resolución definitiva.</p>"
+        },
+        {
+          "question": "¿Cómo se accede al Evaluador?",
+          "answerHtml": "<p>Con el correo y contraseña asociados al repositorio durante el registro inicial en el Validador RECOLECTA.</p>"
+        },
+        {
+          "question": "¿Qué tipo de preguntas tiene el cuestionario?",
+          "answerHtml": "<p>Las preguntas son de respuesta Sí/No y, cuando la respuesta es afirmativa, requieren evidencia justificativa.</p>"
+        },
+        {
+          "question": "¿Qué son evidencias justificativas?",
+          "answerHtml": "<p>Son documentos, enlaces o pruebas que demuestran que el repositorio cumple un criterio: políticas públicas, páginas informativas, capturas, estadísticas, documentación técnica o procedimientos.</p>"
+        },
+        {
+          "question": "¿Qué criterios se evalúan?",
+          "answerHtml": "<p>Políticas, metadatos, interoperabilidad, logs/estadísticas, visibilidad y gestión de datos de investigación.</p>"
+        },
+        {
+          "question": "¿Qué diferencia hay entre criterios obligatorios y recomendados?",
+          "answerHtml": "<p>Los obligatorios deben cumplirse para superar el proceso. Los recomendados mejoran la puntuación final y reflejan mayor madurez del repositorio.</p>"
+        },
+        {
+          "question": "¿Qué es el Distintivo de Calidad?",
+          "answerHtml": "<p>Es el reconocimiento otorgado a repositorios que superan con éxito la evaluación de calidad.</p>"
+        },
+        {
+          "question": "¿Cuánto dura el Distintivo de Calidad?",
+          "answerHtml": "<p>La documentación del procedimiento indica una vigencia de dos años desde la resolución definitiva.</p>"
+        },
+        {
+          "question": "¿Qué es la Mención de Buenas Prácticas en Gestión de Datos?",
+          "answerHtml": "<p>Es una mención adicional vinculada al cumplimiento de buenas prácticas en gestión de datos de investigación.</p>"
+        },
+        {
+          "question": "¿Qué pasa si un repositorio no supera la evaluación?",
+          "answerHtml": "<p>No obtiene el reconocimiento, pero puede usar el resultado para corregir áreas de mejora y presentarse a futuros procesos.</p>"
+        }
+      ]
+    },
+    {
+      "id": "metadatos",
+      "icon": "🧾",
+      "title": "8. Metadatos, identificadores y estándares",
+      "description": "Campos básicos, vocabularios y calidad de la información.",
+      "items": [
+        {
+          "question": "¿Qué son los metadatos?",
+          "answerHtml": "<p>Son datos que describen un recurso: título, autor, fecha, identificador, idioma, derechos, tipo, resumen, fichero, financiación y otros elementos.</p>"
+        },
+        {
+          "question": "¿Por qué son importantes los metadatos?",
+          "answerHtml": "<p>Permiten encontrar, interpretar, enlazar, recolectar y reutilizar los contenidos. Una mala calidad de metadatos reduce visibilidad e interoperabilidad.</p>"
+        },
+        {
+          "question": "¿Qué es Dublin Core?",
+          "answerHtml": "<p>Es un esquema de metadatos ampliamente usado en repositorios, especialmente en el formato OAI-PMH <code>oai_dc</code>.</p>"
+        },
+        {
+          "question": "¿Qué es oai_oaire?",
+          "answerHtml": "<p>Es un perfil de metadatos alineado con OpenAIRE que permite describir recursos con mayor riqueza, incluyendo financiación, derechos, versiones y ubicación del fichero.</p>"
+        },
+        {
+          "question": "¿Qué campos básicos son importantes en oai_dc?",
+          "answerHtml": "<p>Entre los campos básicos destacan <code>dc:title</code>, <code>dc:creator</code>, <code>dc:date</code>, <code>dc:format</code>, <code>dc:identifier</code>, <code>dc:language</code>, <code>dc:rights</code> y <code>dc:type</code>.</p>"
+        },
+        {
+          "question": "¿Qué campos son importantes en OpenAIRE?",
+          "answerHtml": "<p>Título, creador, colaborador, financiación, fin de embargo, idioma, editorial, fecha de publicación, tipo de recurso, descripción, identificador, derechos de acceso, materia y ubicación del fichero.</p>"
+        },
+        {
+          "question": "¿Qué es un DOI?",
+          "answerHtml": "<p>Es un identificador persistente usado para localizar de forma estable publicaciones, datasets y otros objetos digitales.</p>"
+        },
+        {
+          "question": "¿Qué es un Handle?",
+          "answerHtml": "<p>Es otro tipo de identificador persistente usado por muchos repositorios para asignar enlaces estables a sus registros.</p>"
+        },
+        {
+          "question": "¿Qué es ORCID?",
+          "answerHtml": "<p>Es un identificador persistente para autores e investigadores. Ayuda a distinguir personas con nombres similares y a vincular correctamente su producción.</p>"
+        },
+        {
+          "question": "¿Qué son vocabularios controlados?",
+          "answerHtml": "<p>Son listas normalizadas de valores, por ejemplo para tipo de documento, idioma, derechos de acceso o versión del recurso. Evitan variantes y mejoran la recuperación.</p>"
+        },
+        {
+          "question": "¿Por qué se recomienda normalizar nombres de autores?",
+          "answerHtml": "<p>Porque variantes como “García López, M.”, “M. Garcia-Lopez” o “María García López” pueden dispersar resultados. ORCID ayuda a resolver esta ambigüedad.</p>"
+        },
+        {
+          "question": "¿Qué son los derechos de acceso?",
+          "answerHtml": "<p>Indican si el recurso está en acceso abierto, embargado, restringido o cerrado, según el vocabulario usado por el repositorio.</p>"
+        },
+        {
+          "question": "¿Qué es una licencia?",
+          "answerHtml": "<p>Es la condición legal de reutilización del contenido. No debe confundirse con el simple hecho de que un fichero pueda descargarse.</p>"
+        },
+        {
+          "question": "¿Qué significa embargo?",
+          "answerHtml": "<p>Es un periodo durante el cual el recurso no está disponible en abierto aunque pueda existir el registro. Debe indicarse correctamente la fecha de fin de embargo cuando aplique.</p>"
+        },
+        {
+          "question": "¿Por qué se recomienda indicar la ubicación del fichero?",
+          "answerHtml": "<p>Porque permite a recolectores y servicios externos detectar mejor el acceso al contenido completo, especialmente en perfiles OpenAIRE.</p>"
+        }
+      ]
+    },
+    {
+      "id": "incidencias",
+      "icon": "🛠️",
+      "title": "9. Incidencias frecuentes",
+      "description": "Diagnóstico rápido para problemas habituales.",
+      "items": [
+        {
+          "question": "No encuentro un documento que sí está en mi repositorio. ¿Qué hago?",
+          "answerHtml": "<ol><li>Comprueba que el registro se expone por OAI-PMH.</li><li>Verifica que pertenece al set recolectado.</li><li>Valida el registro en el Validador.</li><li>Espera a la siguiente recolección o solicita revisión si el problema persiste.</li></ol>"
+        },
+        {
+          "question": "Un documento aparece en RECOLECTA pero no en el repositorio. ¿Por qué?",
+          "answerHtml": "<p>Puede tratarse de un registro eliminado recientemente que todavía no se ha actualizado en el índice, o de una estrategia de eliminación OAI-PMH no reconocida.</p>"
+        },
+        {
+          "question": "Los filtros muestran valores antiguos. ¿Qué puede pasar?",
+          "answerHtml": "<p>La causa probable es que el índice o la caché todavía conserven valores anteriores. En cambios de proyectos o facetas suele ser necesaria una reindexación.</p>"
+        },
+        {
+          "question": "El número de resultados no coincide con mi repositorio. ¿Es un error?",
+          "answerHtml": "<p>No siempre. Puede haber filtros, registros no recolectados, registros eliminados, duplicados, errores de metadatos o diferencias entre colección completa y set científico.</p>"
+        },
+        {
+          "question": "¿Por qué aparece un repositorio duplicado?",
+          "answerHtml": "<p>Puede deberse a cambios de nombre, configuración doble, identificadores distintos o migraciones. Conviene revisar el registro del repositorio y sus identificadores.</p>"
+        },
+        {
+          "question": "¿Por qué aparecen autores duplicados?",
+          "answerHtml": "<p>Normalmente por variantes de firma, falta de ORCID o diferencias en cómo el repositorio codifica la autoría.</p>"
+        },
+        {
+          "question": "¿Por qué un registro no se actualiza tras corregirlo?",
+          "answerHtml": "<p>Puede faltar actualización del datestamp, estar pendiente la recolección incremental, no haberse reindexado o existir caché.</p>"
+        },
+        {
+          "question": "¿Qué información debo aportar al soporte?",
+          "answerHtml": "<p>Aporta como máximo estos datos mínimos: herramienta afectada, URL o baseURL OAI-PMH, mensaje exacto/log/captura con fecha y hora. Anonimiza correos, tokens, rutas internas o datos personales.</p>"
+        },
+        {
+          "question": "¿Cuándo se considera una incidencia grave?",
+          "answerHtml": "<p>Cuando hay caída total, bloqueo de acceso, posible problema de seguridad, pérdida/corrupción de datos, indexación masivamente incorrecta o errores recurrentes con impacto amplio.</p>"
+        },
+        {
+          "question": "¿Qué hago si veo datos personales que no deberían estar?",
+          "answerHtml": "<p>No los difundas. Registra URL, fecha y captura mínima, y comunícalo al responsable del repositorio o al canal de soporte para revisión.</p>"
+        },
+        {
+          "question": "¿Qué hago si la plataforma no carga?",
+          "answerHtml": "<p>Prueba otro navegador o red, limpia caché y comprueba si el fallo afecta solo a una página o a todo el servicio. Para escalar, incluye fecha, hora, URL, navegador y captura del error.</p>"
+        },
+        {
+          "question": "¿Qué hago si recibo un error 404?",
+          "answerHtml": "<p>Puede ser una URL obsoleta o un recurso retirado. Verifica el enlace desde el repositorio de origen y desde RECOLECTA.</p>"
+        },
+        {
+          "question": "¿Qué hago si recibo un error 500?",
+          "answerHtml": "<p>Es un error de servidor. Anota la URL, fecha, hora y acción realizada antes del error. Si se repite, debe escalarse como incidencia técnica.</p>"
+        }
+      ]
+    },
+    {
+      "id": "integraciones",
+      "icon": "🔗",
+      "title": "10. APIs, widgets e integraciones",
+      "description": "Opciones para reutilizar servicios de RECOLECTA en portales externos.",
+      "items": [
+        {
+          "question": "¿Existe una API de proyectos?",
+          "answerHtml": "<p>Sí. Existe una API REST pública para consultar proyectos y enriquecer el metadato de fuente de financiación.</p>"
+        },
+        {
+          "question": "¿Qué métodos admite la API de proyectos?",
+          "answerHtml": "<p>La documentación indica peticiones HTTP GET.</p>"
+        },
+        {
+          "question": "¿Qué parámetros puedo usar en la API de proyectos?",
+          "answerHtml": "<p>Entre otros: código, título, convocatoria, programa, subprograma, agencia, código de agencia, centro beneficiario, centro de ejecución, duración, actuación, unidad de gestión y entidad convocante.</p>"
+        },
+        {
+          "question": "¿Necesito autenticación para la API de proyectos?",
+          "answerHtml": "<p>La API se describe como de acceso público y sin autenticación para consultar información de proyectos.</p>"
+        },
+        {
+          "question": "¿Existe una API de documentos relacionados?",
+          "answerHtml": "<p>Sí. Permite consultar documentos relacionados o versiones a partir de título, autor y año.</p>"
+        },
+        {
+          "question": "¿Qué significa usar “all” como año en documentos relacionados?",
+          "answerHtml": "<p>Permite buscar coincidencias independientemente del año de publicación.</p>"
+        },
+        {
+          "question": "¿Por qué debo codificar caracteres especiales en una URL?",
+          "answerHtml": "<p>Porque espacios, tildes y otros caracteres deben representarse correctamente para evitar errores de sintaxis. Por ejemplo, un espacio se codifica como <code>%20</code>.</p>"
+        },
+        {
+          "question": "¿Existe un widget para integrar el buscador?",
+          "answerHtml": "<p>Sí. Hay un widget reutilizable que permite insertar una caja de búsqueda en portales externos y redirigir al buscador oficial con filtros preconfigurados.</p>"
+        },
+        {
+          "question": "¿Qué permite hacer el widget del buscador?",
+          "answerHtml": "<p>Mostrar un buscador de publicaciones en acceso abierto, filtrar por tipo de documento, redirigir al buscador oficial e integrarse en CMS como Directus, Drupal o WordPress.</p>"
+        },
+        {
+          "question": "¿Por qué no se ve el widget en mi CMS?",
+          "answerHtml": "<p>Algunos CMS bloquean etiquetas <code>&lt;script&gt;</code> dentro del contenido. En ese caso, conviene cargar el JavaScript y CSS desde la plantilla o tema del portal.</p>"
+        },
+        {
+          "question": "¿Puedo personalizar los textos del widget?",
+          "answerHtml": "<p>Sí. El widget permite adaptar textos visibles mediante atributos HTML como título, descripción, placeholder, texto de botón o apertura en nueva pestaña.</p>"
+        },
+        {
+          "question": "¿Puedo personalizar los estilos del widget?",
+          "answerHtml": "<p>Sí. Puedes sobrescribir clases CSS desde la hoja de estilos de tu portal, cuidando que la personalización no afecte a la legibilidad o funcionalidad.</p>"
+        },
+        {
+          "question": "¿Qué hago si los cambios del widget no se reflejan?",
+          "answerHtml": "<p>Prueba refresco forzado, modo incógnito y revisión de caché del navegador, CMS o CDN.</p>"
+        },
+        {
+          "question": "¿Conviene usar una versión fija del widget?",
+          "answerHtml": "<p>Sí. Usar versiones con tag evita cambios inesperados en portales ya publicados.</p>"
+        }
+      ]
+    },
+    {
+      "id": "privacidad",
+      "icon": "🔐",
+      "title": "11. Privacidad, seguridad y contacto",
+      "description": "Buenas prácticas al comunicar dudas o incidencias.",
+      "items": [
+        {
+          "question": "¿Qué datos no debo enviar nunca?",
+          "answerHtml": "<p>No envíes contraseñas, tokens, claves API privadas, cookies de sesión, rutas internas sensibles, documentos confidenciales ni datos personales innecesarios.</p>"
+        },
+        {
+          "question": "¿Cómo anonimizo un log?",
+          "answerHtml": "<p>Sustituye correos, usuarios, IPs internas, identificadores personales, tokens y rutas privadas por marcadores como <code>&lt;EMAIL&gt;</code>, <code>&lt;TOKEN&gt;</code> o <code>&lt;RUTA_INTERNA&gt;</code>.</p>"
+        },
+        {
+          "question": "¿Qué debe incluir una captura útil?",
+          "answerHtml": "<p>URL visible, mensaje de error, fecha y hora aproximada, acción realizada y, si aplica, identificador del registro. Evita mostrar datos sensibles.</p>"
+        },
+        {
+          "question": "¿A quién contacto si el error está en un documento?",
+          "answerHtml": "<p>Primero al repositorio de origen, porque es quien gestiona el contenido y los metadatos fuente. Si el problema aparece solo en RECOLECTA, se puede escalar con evidencias.</p>"
+        },
+        {
+          "question": "¿A quién contacto si el problema es del Validador o Evaluador?",
+          "answerHtml": "<p>Contacta con el canal de soporte de RECOLECTA/FECYT indicando herramienta afectada, usuario o repositorio, fecha, hora y mensaje de error.</p>"
+        },
+        {
+          "question": "¿Cómo redacto una incidencia clara?",
+          "answerHtml": "<p>Incluye resumen, pasos para reproducir, resultado esperado, resultado obtenido, alcance, capturas o logs anonimizados y severidad estimada.</p>"
+        },
+        {
+          "question": "¿Qué severidad tiene mi incidencia?",
+          "answerHtml": "<p><strong>S1:</strong> caída, bloqueo total, seguridad o pérdida/corrupción de datos. <strong>S2:</strong> funcionalidad degradada, indexación incorrecta o errores recurrentes. <strong>S3:</strong> duda funcional, consulta, mejora o incidencia menor.</p>"
+        },
+        {
+          "question": "¿Qué información mínima necesito para escalar un problema OAI-PMH?",
+          "answerHtml": "<p>baseURL OAI-PMH, verbo afectado, metadataPrefix, identificador o set si aplica, mensaje exacto, fecha y hora, y ejemplo de registro si el fallo afecta a un elemento concreto.</p>"
+        }
+      ]
+    }
+  ]
+}
