@@ -19,12 +19,15 @@
     
 
     [data-recolecta-faq-usuarios-widget] {
-  margin: 0;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.55;
-}
+      margin: 0;
+      font-family: Montserrat, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    [data-recolecta-faq-usuarios-widget] .wrap.hero-grid > div > p {
+        color: #85c6ff;
+    }
 
     [data-recolecta-faq-usuarios-widget] a { color: var(--brand); }
 
