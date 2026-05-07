@@ -42,9 +42,17 @@
     [data-recolecta-faq-usuarios-widget] .skip-link:focus { left: 8px; }
 
     [data-recolecta-faq-usuarios-widget] header.hero {
-      background: linear-gradient(135deg, #003f73 0%, #005ea8 58%, #2f8ed8 100%);
+
       color: #fff;
       padding: 54px 22px 44px;
+      position: relative;
+      min-height: 360px;
+      border-radius: 18px;
+      overflow: hidden;
+      background-image: url("https://recolecta.fecyt.es/sites/default/files/2023-04/background-recolecta.jpg");
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
     }
 
     [data-recolecta-faq-usuarios-widget] .wrap {
